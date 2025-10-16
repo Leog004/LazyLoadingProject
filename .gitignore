@@ -1,0 +1,148 @@
+# Common .gitignore for cross-platform projects
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Editor/IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sublime-workspace
+*.sublime-project
+*.tmproj
+*.swp
+
+# JetBrains Rider / IntelliJ
+*.iml
+/.idea/
+out/
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.VC.opendb
+*.vcxproj.user
+*.userprefs
+
+# Build outputs
+bin/
+obj/
+Build/
+build/
+dist/
+publish/
+*.exe
+*.dll
+*.app
+*.class
+*.o
+*.so
+*.dylib
+*.pyc
+*.pyo
+
+# .NET / NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+TestResults/
+*.dbmdl
+*.bak
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Python
+__pycache__/
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+coverage.xml
+htmlcov/
+*.egg-info/
+dist/
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+.rspec
+
+# Java / Gradle / Maven
+target/
+.gradle/
+.gradle-cache/
+build/
+*.class
+*.war
+*.ear
+*.jar
+
+# Go
+bin/
+pkg/
+*.exe
+
+# Rust
+target/
+**/*.rs.bk
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Secrets / environment
+.env
+.env.*
+secrets.*
+credentials
+*.pem
+*.key
+*.crt
+
+# Docker
+docker-compose.override.yml
+Dockerfile.*
+**/Dockerfile.*
+
+# Misc
+coverage/
+coverage.*
+.vagrant/
+.idea/
+*.iml
+
+# Local overrides (uncomment and customize if needed)
+# !.env.example
+# !/README.md
